@@ -1,0 +1,38 @@
+body {
+    background-color: #ffffff;
+    font-family: 'Arial', sans-serif;
+}
+
+
+.profile-img {
+    border-radius: 30px;
+    max-width: 250px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    border: 5px #fff;
+}
+
+
+.lead {
+    font-size: 1.15rem;
+    line-height: 1.6;
+}
+
+
+.footer-section {
+   
+    background-color: #b1b0b0; 
+}
+
+/* відступи для пунктів списку знизу*/
+.footer-section .list-unstyled li {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+/* шоб посилання знизу не підкреслювались, поки на них не наведеш */
+.footer-section a {
+    text-decoration: none;
+}
+.footer-section a:hover {
+    text-decoration: underline;
+}
